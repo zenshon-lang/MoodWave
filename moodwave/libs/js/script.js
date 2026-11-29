@@ -34,6 +34,12 @@ var artists = [
     info: [["Nama panggung", "Ian"], ["Nama asli", "Jeong Lee-an"], ["Posisi", "Dancer, Vocalist, Visual, Center"]] },
   { id: 9, name: "Ye-on", type: "Anggota", photo: "artists/ye-on.jpg", portrait: "artists/ye-on.jpg", groupId: 1, short: "Lead Vocalist, Maknae", about: "",
     info: [["Nama panggung", "Ye-on"], ["Nama asli", "Kim Na-yeon"], ["Posisi", "Lead Vocalist, Maknae"]] }
+  /*{ id: 10, name: "Example Group", type: "Grup", photo: "h2hgrouplogo.jpg", portrait: "h2hgrouplogo.jpg", short: "Example label, 3 members",
+    about: "Contoh grup baru yang ditambahkan ke katalog artis MoodWave.",
+    info: [["Nama grup", "Example Group"], ["Agensi", "Example Entertainment"], ["Jumlah anggota", "3 orang"], ["Debut", "27 November 2026"], ["Fandom", "Example Fans"]],
+    members: [] }*/
+  /*{ id: 11, name: "Example Member", type: "Anggota", photo: "h2hgrouplogo.jpg", portrait: "h2hgrouplogo.jpg", groupId: 10, short: "Main Vocalist, Dancer", about: "",
+    info: [["Nama panggung", "Example Member"], ["Nama asli", "Sample Member"], ["Posisi", "Main Vocalist, Dancer"], ["Tanggal lahir", "1 Januari 2005"]] }*/
 ];
 
 var songs = [
@@ -55,6 +61,7 @@ var songs = [
   { id: 16, title: "Moonride", artist: 1, album: "Moonride (Digital Single)", cover: "moonride", label: "SM Entertainment", collab: "Kia", vibes: "Chill", vibeGroup: "Night & Dreamy", genre: "K-Pop", sub: "City Pop", genreGroup: "Retro & Funk", bpm: 110, released: "15 Sep 2026", duration: "3:15", language: "Korea", origLabel: "Korea", origin: "Korsel", desc: "Nuansa malam.", story: "Proyek digital." },
   { id: 17, title: "Candy Box Lover", artist: 1, album: "Candy Box Lover (Digital Single)", cover: "candy-box-lover", label: "SM Entertainment", collab: "SM", vibes: "Bright", vibeGroup: "Sweet & Playful", genre: "K-Pop", sub: "Dance-Pop", genreGroup: "Dance-Pop", bpm: 125, released: "8 Okt 2026", duration: "3:02", language: "Jepang", origLabel: "Jepang", origin: "Korsel", desc: "Konsep warna-warni.", story: "Rilisan spesial." },
   { id: 18, title: "Next Chapter", artist: 1, album: "Next Chapter (Digital Single)", cover: "next-chapter", label: "SM Entertainment", collab: "SM", vibes: "Uplifting", vibeGroup: "High Energy", genre: "K-Pop", sub: "Pop Rock", genreGroup: "Pop Rock", bpm: 128, released: "1 Nov 2026", duration: "3:35", language: "Inggris", origLabel: "Inggris", origin: "Korsel", desc: "Anthem emosional.", story: "Langkah baru." }
+  /*{ id: 19, title: "p", artist: 1, album: "p (Digital Single)", cover: "lemon-tang", label: "SM Entertainment", collab: "SM", vibes: "High-energy", vibeGroup: "High Energy", genre: "K-Pop", sub: "Dance-Pop", genreGroup: "Dance-Pop", bpm: 120, released: "27 Nov 2026", duration: "3:30", language: "Korea", origLabel: "Korea", origin: "Korsel", desc: "Lagu baru.", story: "Ditambahkan ke katalog MoodWave." } */
 ];
 
 var tempoInfo = { slow: { label: "Lambat" }, mid: { label: "Sedang" }, fast: { label: "Cepat" }, veryfast: { label: "Sangat cepat" } };
@@ -265,8 +272,7 @@ $(document).ready(function () {
   $(".artist-filter").on("click", function () { $(".artist-filter").removeClass("active"); $(this).addClass("active"); renderArtists($(this).attr("data-type")); });
   $(".tab").on("click", function () { showLyrics($(this).attr("data-ver")); });
 
-  $("#brandLink").on("click", function (e) { e.preventDefault(); resetFilters(); showPage("pageHome"); });
-  $("#menuToggle").on("click", function (e) { e.preventDefault(); $("#sidebar").toggleClass("closed"); $("body").toggleClass("menu-closed"); });
+  $("#brandLink").on("click", function (e) { e.preventDefault(); $("#sidebar").toggleClass("closed"); $("body").toggleClass("menu-closed"); });
   $(document).on("click", "#homePrevBtn", function() {
     var container = $("#homeCarousel")[0];
     var itemWidth = $(".home-slide").outerWidth() + 20;

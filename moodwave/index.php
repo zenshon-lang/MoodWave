@@ -14,9 +14,6 @@
     <div class="layout" id="mainLayout">
         <!-- SIDEBAR -->
         <nav class="side-nav" id="sidebar">
-            <button id="menuToggle" class="menu-toggle" aria-label="Toggle Menu">
-                <span></span><span></span><span></span>
-            </button>
             <div class="nav-links-container">
                 <a href="#" class="nav-link active go-page" data-page="pageHome">Beranda</a>
                 <a href="#" class="nav-link go-page" data-page="pageVibe">Pilih Vibe</a>
